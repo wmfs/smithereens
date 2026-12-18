@@ -1,3 +1,17 @@
+## [1.80.0](https://github.com/wmfs/smithereens/compare/v1.79.0...v1.80.0) (2026-12-18)
+
+### Build system dependencies :hammer:
+
+* **deps-dev:** update dependency cz-conventional-changelog to v6 ([#486](https://github.com/wmfs/smithereens/issues/486)) ([0ec4ad3](https://github.com/wmfs/smithereens/commit/0ec4ad335ceb2ad0505f70f2ea760d79e24569b9))
+* **deps-dev:** update dependency semantic-release to v26 ([#487](https://github.com/wmfs/smithereens/issues/487)) ([7c205da](https://github.com/wmfs/smithereens/commit/7c205dacb55d469317c3d35125e2ab17fad1b673))
+* **deps-dev:** update devdependencies (non-major) ([#488](https://github.com/wmfs/smithereens/issues/488)) ([46942fa](https://github.com/wmfs/smithereens/commit/46942fa2c16d8d5112ef926b7c2df24180391dc0))
+* **deps:** update dependency glob to v14.0.9 ([#485](https://github.com/wmfs/smithereens/issues/485)) ([a4bbea8](https://github.com/wmfs/smithereens/commit/a4bbea829df1ac927c7ef6838e6f5395a5816dd8))
+
+### CICD Configuration Changes :construction_worker:
+
+* add tymly-ci commit check [sc-34622] ([ba8f0e8](https://github.com/wmfs/smithereens/commit/ba8f0e83799bc21d8a59779af27ecc3739945298))
+* use wmfs/tymly-ci@1 [sc-34622] ([#484](https://github.com/wmfs/smithereens/issues/484)) ([b7573db](https://github.com/wmfs/smithereens/commit/b7573dbeca18b0dc300e4d1e0cf6451475f0479c))
+
 ## [1.79.0](https://github.com/wmfs/smithereens/compare/v1.78.1...v1.79.0) (2026-11-18)
 
 ### Build system dependencies :hammer:
